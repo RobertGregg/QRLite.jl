@@ -1,0 +1,13 @@
+name = "QRLite"
+uuid = "337364ed-dd4a-424e-93ab-aa9ef12bf4b1"
+authors = ["Robert Gregg <robwgregg@gmail.com> and contributors"]
+version = "1.0.0-DEV"
+
+[compat]
+julia = "1.10.10"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
